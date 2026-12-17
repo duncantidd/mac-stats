@@ -1,0 +1,14 @@
+/Users/duncantidd/Develop/mac-stats/target/release/build/thiserror/493bc3ef12e719c5/out/thiserror-493bc3ef12e719c5.d: /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /Users/duncantidd/Develop/mac-stats/target/release/build/thiserror/89105f2ca5a4b581/out/private.rs
+
+/Users/duncantidd/Develop/mac-stats/target/release/build/thiserror/493bc3ef12e719c5/out/libthiserror-493bc3ef12e719c5.rlib: /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /Users/duncantidd/Develop/mac-stats/target/release/build/thiserror/89105f2ca5a4b581/out/private.rs
+
+/Users/duncantidd/Develop/mac-stats/target/release/build/thiserror/493bc3ef12e719c5/out/libthiserror-493bc3ef12e719c5.rmeta: /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs /Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs /Users/duncantidd/Develop/mac-stats/target/release/build/thiserror/89105f2ca5a4b581/out/private.rs
+
+/Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/lib.rs:
+/Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/aserror.rs:
+/Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/display.rs:
+/Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/var.rs:
+/Users/duncantidd/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.21/src/private.rs:
+/Users/duncantidd/Develop/mac-stats/target/release/build/thiserror/89105f2ca5a4b581/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/duncantidd/Develop/mac-stats/target/release/build/thiserror/89105f2ca5a4b581/out

@@ -18,9 +18,10 @@ Click it for exact figures and settings: what to show, °C or °F, memory as GB 
 
    Press Enter to accept the defaults, then open a new Terminal window.
 
-3. **Build and install Mac Stats.** In Terminal, go to this folder and run the script:
+3. **Build and install Mac Stats.** In Terminal, clone the repository, go into it and run the script:
 
-       cd ~/Downloads/mac-stats
+       git clone https://github.com/duncantidd/mac-stats.git
+       cd mac-stats
        ./build.sh --install
 
    This puts **Mac Stats.app** in Applications and starts it. Look at the right-hand end of your menu bar.
